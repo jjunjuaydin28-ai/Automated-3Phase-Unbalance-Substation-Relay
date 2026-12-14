@@ -58,11 +58,5 @@ $$\phi = \arctan\left(\frac{12.9904}{17.5000}\right) = \arctan(0.7423) = 36.5868
 | 32 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
 ```[span_6](start_span)[span_6](end_span)
 
-### Quick Steps to Paste & Verify
 
-* **Paste inside the `Edit` tab:** Place the cursor where the deleted section was and paste the clean block above so every row stays on its own single line[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span).
-* **Tap `Preview`:** Confirm the 32 rows render as a proper table with no grey code box or `[span_...]` text[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span).
-* **Tap `Commit changes...`:** Save the updated `README.md` directly to `main`[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span)[span_14](start_span)[span_14](end_span).
-
-http://googleusercontent.com/lmdx_content/wNQwUuViwMlwidIylioBRMjlJXpfvXjQqlglCtEOJDXLClIJcpjMZvDXXUiFEWXirBhipduVxuRedAfIsHCyAvVhCZNrmYRbmoEVgtQsLhIPoxayUGnmWFVxrdHXFAgNWhzWAFxKogsvPIrtgrhtci27405
 
