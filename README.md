@@ -70,4 +70,14 @@ Your handwritten table has inputs `A`, `B`, `C`, `D`, `E`, intermediate columns 
 * **Angle value:** Your notebook writes `36.5868°` (whereas `arctan(12.9904 / 17.5000)` is `36.5880°` if unrounded)—keep `36.5868°` if your grading/whitepaper expects the exact value from your handwritten calculation[span_4](start_span)[span_4](end_span).
 
 http://googleusercontent.com/lmdx_content/kKegBmuZbdulyaoCEXHoDdybKulBtdZDzMIsnFEOUQsNhpcycQtBknGubYWUCvqjSwsxfDFPpkqpydVOeqNWEwZOJFbztraxOgzgGeBtpmfvyJVnfGftfeyMtgOnghoeklfScdbYYvqjZxuJPWZkmhJhgUJMjdwntuhSpUATxMJUBHtewQZCfRmIWHvTyNBhBpWXORKioQdekIpGcunHsfpEAEkFbdEXFUXyuSpIBxMIlBSoYTXSHnepNVoYFnpCQSDpGvorLCPdxhKJPDdnBMKREFtKtHagcwuRzkyoqNJGescBVUOsPEmlRGGyguLYYpr897816
+## Pull-Down Resistor Stabilization & High-Impedance Noise Suppression
+
+### Eliminating Floating High-Impedance Node Noise
+When logic or comparator input nodes (`A`, `B`, `C`, `D`, `E`) are left undriven or open, they sit in a **high-impedance (floating) state**. In a substation environment with nearby switching transients, stray capacitive coupling, and electromagnetic interference, a floating node can pick up induced voltage and drift unpredictably between logic states—causing false gate transitions (`G1–G4`), erratic output flags (`Y`), and nuisance relay trips.
+
+### How Pull-Down Resistors Stabilize the Circuit
+Adding pull-down resistors from each high-impedance input node to ground (`GND`) stabilizes the circuit in three ways:
+* **Defines a clean logic `0` reference:** When no active high signal is applied, the resistor pulls the node voltage down toward ground (`0 V`), keeping the input reliably at logic `0` instead of floating.
+* **Drains stray charge and noise:** Induced capacitive charge and high-frequency noise are shunted to ground rather than accumulating on high-impedance input nodes.
+* **Prevents false unbalance/trip triggers:** By holding unused or inactive inputs steady at logic `0`, the 32-state logic stage only responds to real signal transitions, keeping relay behavior predictable and stabilizing grid monitoring.
 
