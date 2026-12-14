@@ -63,7 +63,7 @@ Your handwritten table has inputs `A`, `B`, `C`, `D`, `E`, intermediate columns 
 | 30 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0 |
 | 31 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
 | 32 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
-```[span_2](start_span)[span_2](end_span)
+[span_2](start_span)[span_2](end_span)
 
 ### Quick Check Before You Commit
 * **Faint bits in `G1–G4` and `Y`:** A few `0`s and `1`s near the bottom-right of the notebook page are lightly written or crowded[span_3](start_span)[span_3](end_span). Scan rows `17–32` against your paper once pasted so any faint bit matches your exact circuit.
