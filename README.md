@@ -28,7 +28,7 @@ $$\phi = \arctan\left(\frac{12.9904}{17.5000}\right) = \arctan(0.7423) = 36.5868
 
 Your handwritten table has inputs `A`, `B`, `C`, `D`, `E`, intermediate columns `G1`–`G4`, and output `Y` across rows `1`–`32`[span_1](start_span)[span_1](end_span). Copy and paste this table into `README.md`:
 
-```markdown
+
 | # | A | B | C | D | E | G1 | G2 | G3 | G4 | Y |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
