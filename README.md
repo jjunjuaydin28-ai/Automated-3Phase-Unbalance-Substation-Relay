@@ -35,7 +35,7 @@ Your handwritten table has inputs `A`, `B`, `C`, `D`, `E`, intermediate columns 
 | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 |
 | 3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
 | 4 | 0 | 0 | 0 | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
-| 5 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 0 |
+|8 5 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 0 |
 | 6 | 0 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 1 | 0 |
 | 7 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 0 |
 | 8 | 0 | 0 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
@@ -70,6 +70,4 @@ Your handwritten table has inputs `A`, `B`, `C`, `D`, `E`, intermediate columns 
 * **Angle value:** Your notebook writes `36.5868°` (whereas `arctan(12.9904 / 17.5000)` is `36.5880°` if unrounded)—keep `36.5868°` if your grading/whitepaper expects the exact value from your handwritten calculation[span_4](start_span)[span_4](end_span).
 
 http://googleusercontent.com/lmdx_content/zkFgjUAKUGontKoOxKYkJfYsKgbTaAgkzwBfVlBuOQTTMFkedsDCOrybysdRwZaxSMqYyHKqTssesfhIPTlggzNLWIwOJRkFRncBTkwUyWnGvGHYqkpRwicIFIhGydGXkhipznCmxaBxsMymtGPWqqKLHmTpjiyeHPQjFxxWlbITTbzcgCGycNCJZItphKEXKtRmpTcZlwqUzjBoSOEvmheMmpmsQUczdrtNxelepFAkkKKScktyALZmpuYPwsEzSSPXVQAeaSxIwWrrFFGBeanBIYSziCochUPNWQpwcMwyIGPeemjIpScHfXfeKutNey1682827
-## 5. Pull-Down Resistor Stabilization & High-Impedance Noise Suppression
 
-When digital switch or gate inputs (`A`–`E` / `SW1`–`SW5`) are open or undriven, they present high input impedance and can behave as floating nodes susceptible to stray capacitive coupling, switching transients, and electromagnetic noise in a substation environment. Pull-down resistors referenced to ground (`GND1`) anchor inactive nodes to a defined logic-low level (`0 V`), drain induced charge before it crosses gate switching thresholds, and prevent false intermediate states (`G1`–`G4`) or spurious output (`Y`) / indicator (`D1`) triggers—stabilizing relay response across the grid.
