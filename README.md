@@ -56,6 +56,9 @@ $$\phi = \arctan\left(\frac{12.9904}{17.5000}\right) = \arctan(0.7423) = 36.5868
 | 30 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 0 |
 | 31 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
 | 32 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 |
+## 5. Pull-Down Resistor Stabilization & High-Impedance Noise Suppression
+
+When digital switch or gate inputs (`A`–`E` / `SW1`–`SW5`) are open or undriven, they present high input impedance and can behave as floating nodes susceptible to stray capacitive coupling, switching transients, and electromagnetic noise in a substation environment. Pull-down resistors referenced to ground (`GND1`) anchor inactive nodes to a defined logic-low level (`0 V`), drain induced charge before it crosses gate switching thresholds, and prevent false intermediate states (`G1`–`G4`) or spurious output (`Y`) / indicator (`D1`) triggers—stabilizing relay response across the grid.
 
 
 
